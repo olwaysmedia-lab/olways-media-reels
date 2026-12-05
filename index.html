@@ -24,13 +24,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Caveat:wght@600;700&family=Courier+Prime:wght@400;700&family=DM+Serif+Display&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=20261201c">
 <style>
-.rart{max-width:860px}.rart .step p,.rart .step li{font-family:'DM Sans',sans-serif}.bar{width:100%}.bar em{max-width:calc(100% - 130px)}
+.rart{max-width:860px}.rart .cxstep p,.rart .cxstep li{font-family:'DM Sans',sans-serif}.bar{width:100%}.bar em{max-width:calc(100% - 130px)}
 .pbar{position:sticky;top:var(--navh,64px);z-index:40;background:#fff;border-bottom:3px solid #1A1A1A;padding:10px 0}
 .pbar .wrap{display:flex;align-items:center;gap:14px}
 .pbar .trk{flex:1;height:16px;border:2px solid #1A1A1A;background:#f3f1ea;position:relative;overflow:hidden}
 .pbar .fill{position:absolute;inset:0 auto 0 0;width:0;background:#E8432E;transition:width .4s}
 .pbar b{font-family:'Courier Prime',monospace;white-space:nowrap}
-.story{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px;margin:10px 0 26px}
+.cxstory{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px;margin:10px 0 26px}
 .sc{border:3px solid #1A1A1A;box-shadow:5px 5px 0 #1A1A1A;padding:12px 18px;text-align:center;min-width:150px;transform:rotate(-2deg)}
 .sc small{display:block;font-family:'Courier Prime',monospace;font-weight:700;letter-spacing:.08em}
 .sc b{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:2.3rem;line-height:1.1}
@@ -41,8 +41,8 @@
 .road a{border:2px solid #1A1A1A;background:#fff;padding:10px 6px;text-align:center;text-decoration:none;color:#1A1A1A;font-size:.85rem;font-weight:700;transition:transform .15s}
 .road a:hover{transform:translateY(-3px);background:#FFD84A}
 .road i{display:block;font-style:normal;font-family:'Bricolage Grotesque';font-weight:800;font-size:1.5rem}
-.road a.ok{background:#1A1A1A;color:#fff}
-.step{border:3px solid #1A1A1A;background:#fff;box-shadow:7px 7px 0 var(--c);padding:26px 24px;margin:0 0 38px;position:relative;scroll-margin-top:80px}
+.road a.cxok{background:#1A1A1A;color:#fff}
+.cxstep{border:3px solid #1A1A1A;background:#fff;box-shadow:7px 7px 0 var(--c);padding:26px 24px;margin:0 0 38px;position:relative;scroll-margin-top:80px}
 .shead{display:flex;gap:18px;align-items:flex-start;margin-bottom:14px}
 .sbig{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:4.6rem;line-height:.85;color:var(--c);-webkit-text-stroke:2px #1A1A1A;flex:0 0 auto}
 .stag{display:inline-block;background:#1A1A1A;color:#fff;font-family:'Courier Prime',monospace;font-weight:700;font-size:.75rem;padding:3px 8px;letter-spacing:.08em}
@@ -57,18 +57,18 @@
 .chk label{display:flex;gap:12px;align-items:flex-start;cursor:pointer;font-size:1.02rem;line-height:1.45}
 .chk input{width:22px;height:22px;flex:0 0 22px;margin-top:2px;accent-color:#E8432E}
 .chk .cn{font-family:'Courier Prime',monospace;font-weight:700;background:#1A1A1A;color:#fff;padding:0 6px;flex:0 0 auto}
-.chk li.on{background:#fff7d1}.chk li.on .ct{text-decoration:line-through;opacity:.55}
+.chk li.cxon{background:#fff7d1}.chk li.cxon .ct{text-decoration:line-through;opacity:.55}
 .vs{display:grid;grid-template-columns:1fr auto 1.5fr;gap:14px;align-items:center;margin:8px 0 18px}
 .vsc{border:2px solid #1A1A1A;padding:14px;background:#f8f6ef}
 .vsc small,.pc small{font-family:'Courier Prime',monospace;font-weight:700}
-.vsc .big{font-family:'Bricolage Grotesque';font-weight:800;font-size:3.4rem;line-height:1}
+.vsc .cxbig{font-family:'Bricolage Grotesque';font-weight:800;font-size:3.4rem;line-height:1}
 .vsc p{margin:0}.vsm{font-size:3rem;font-weight:800;color:#E8432E}
 .bar{display:flex;align-items:center;gap:8px;margin:8px 0}
 .bar span{width:120px;flex:0 0 120px;font-size:.9rem;font-weight:700}
 .bar em{display:block;flex:0 0 auto;height:18px;border:2px solid #1A1A1A;background:#E8432E;width:0;transition:width 1s .2s}
 .bar em.g{background:#bbb}
-.in .bar em,.in .cr em{width:var(--w)}
-.note{font-size:.82rem;color:#777;margin:8px 0 0;font-style:italic}
+.cxin .bar em,.cxin .cr em{width:var(--w)}
+.cxnote{font-size:.82rem;color:#777;margin:8px 0 0;font-style:italic}
 .why{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .wc{border:2px dashed #1A1A1A;padding:12px;background:#fff}.wc b{color:#E8432E}.wc p{margin:6px 0 0;font-size:.95rem}
 .funnel{margin:6px 0 10px}
@@ -76,7 +76,7 @@
 .fl i{font-style:normal;color:#1A1A1A;font-family:'Bricolage Grotesque';font-weight:800;font-size:1.6rem;background:#fff;border:2px solid #1A1A1A;border-radius:50%;width:42px;height:42px;display:grid;place-items:center;flex:0 0 42px}
 .fl b{font-family:'Bricolage Grotesque';font-weight:800;font-size:1.3rem}.fl span{font-size:.92rem}
 .f1{width:100%;background:#FFD84A}.f2{width:84%;background:#fff;transition-delay:.15s}.f3{width:68%;background:#E8432E;color:#fff;transition-delay:.3s}
-.in .fl{opacity:1;transform:none}
+.cxin .fl{opacity:1;transform:none}
 .fout{text-align:center;font-family:'Caveat',cursive;font-size:1.6rem}
 .pvs{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:6px 0 4px}
 .pc{border:3px solid #1A1A1A;padding:14px}.pc ul{list-style:none;padding:0;margin:8px 0 0}.pc li{margin:6px 0;font-weight:600}
@@ -91,12 +91,12 @@
 .cr.w{border:4px solid #E8432E;transform:scale(1.06)}.cr.w em{background:#E8432E}
 .wb{position:absolute;top:-14px;left:50%;transform:translateX(-50%) rotate(-4deg);background:#E8432E;color:#fff;font-size:.75rem;padding:2px 8px;border:2px solid #1A1A1A}
 .flags{display:grid;gap:10px}.fg{display:flex;gap:12px;align-items:center;border:2px solid #1A1A1A;padding:10px 14px;background:#fff}.fg b{font-size:1.5rem}.fg p{margin:0}
-.done{display:none;text-align:center;border:3px solid #1A1A1A;background:#FFD84A;box-shadow:7px 7px 0 #E8432E;padding:24px;margin:0 0 30px}
-.done b{font-family:'Bricolage Grotesque';font-weight:800;font-size:1.8rem}.done.show{display:block;animation:pop .4s}
+.cxdone{display:none;text-align:center;border:3px solid #1A1A1A;background:#FFD84A;box-shadow:7px 7px 0 #E8432E;padding:24px;margin:0 0 30px}
+.cxdone b{font-family:'Bricolage Grotesque';font-weight:800;font-size:1.8rem}.cxdone.cxshow{display:block;animation:pop .4s}
 @keyframes pop{0%{transform:scale(.8)}70%{transform:scale(1.04)}100%{transform:scale(1)}}
-.rv{opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s}.rv.in{opacity:1;transform:none}
-@media(max-width:700px){.road{grid-template-columns:repeat(3,1fr)}.vs,.pvs,.why{grid-template-columns:1fr}.vsm{text-align:center}.sbig{font-size:3.2rem}.step{padding:20px 16px}.shead{flex-wrap:wrap}.smini{margin-left:0}.f2{width:92%}.f3{width:84%}}
-@media(prefers-reduced-motion:reduce){.rv,.fl,.bar em,.cr em{transition:none}}
+.cxrv{opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s}.cxrv.cxin{opacity:1;transform:none}
+@media(max-width:700px){.road{grid-template-columns:repeat(3,1fr)}.vs,.pvs,.why{grid-template-columns:1fr}.vsm{text-align:center}.sbig{font-size:3.2rem}.cxstep{padding:20px 16px}.shead{flex-wrap:wrap}.smini{margin-left:0}.f2{width:92%}.f3{width:84%}}
+@media(prefers-reduced-motion:reduce){.cxrv,.fl,.bar em,.cr em{transition:none}}
 </style>
 </head>
 <body>
@@ -120,7 +120,7 @@
 </header>
 <div class="pbar"><div class="wrap"><b>YOUR PROGRESS</b><div class="trk"><div class="fill" id="pfill"></div></div><b id="ptxt">0 / 0 done</b></div></div>
 <section style="padding-top:10px">
-  <div class="wrap"><article class="rart"><div class="story">
+  <div class="wrap"><article class="rart"><div class="cxstory">
 <div class="sc sc1"><small>FOLLOWERS</small><b>2,00,000</b></div><div class="sarr">→</div>
 <div class="sc sc2"><small>PAID</small><b>₹40,000</b></div><div class="sarr">→</div>
 <div class="sc sc3"><small>ORDERS</small><b>0</b></div>
@@ -130,42 +130,42 @@
 <a href="r/creator/#s3"><i>3</i><span>Find creators</span></a>
 <a href="r/creator/#s4"><i>4</i><span>Partnership ad</span></a>
 <a href="r/creator/#s5"><i>5</i><span>3-day test</span></a>
-<a href="r/creator/#s6"><i>6</i><span>Red flags</span></a></nav><div class="step" id="s1" style="--c:#E8432E">
+<a href="r/creator/#s6"><i>6</i><span>Red flags</span></a></nav><div class="cxstep" id="s1" style="--c:#E8432E">
 <div class="shead"><div class="sbig">01</div><div><span class="stag">THE PROBLEM</span><h2>Why follower count lies</h2><p class="sint">A big number on the profile tells you nothing about who will buy.</p></div><span class="smini" data-for="1"></span></div>
-<div class="vs"><div class="vsc"><small>WHAT YOU SEE</small><div class="big">200K</div><p>followers</p></div>
+<div class="vs"><div class="vsc"><small>WHAT YOU SEE</small><div class="cxbig">200K</div><p>followers</p></div>
 <div class="vsm">≠</div>
 <div class="vsc vsr"><small>WHAT ACTUALLY MATTERS</small>
 <div class="bar"><span>Your city</span><em style="--w:14%"></em></div>
 <div class="bar"><span>Other cities</span><em style="--w:34%" class="g"></em></div>
 <div class="bar"><span>Other countries</span><em style="--w:52%" class="g"></em></div>
-<p class="note">Example split. Check each creator's real audience location.</p></div></div><div class="why">
+<p class="cxnote">Example split. Check each creator's real audience location.</p></div></div><div class="why">
 <div class="wc"><b>Followers ≠ buyers</b><p>Most of the audience can live where you don't deliver.</p></div>
 <div class="wc"><b>Paid posts are blind</b><p>One post, paid up front. No targeting, no testing.</p></div>
-<div class="wc"><b>Likes ≠ orders</b><p>Judge by cost per result, not views.</p></div></div></div><div class="step" id="s2" style="--c:#FFD84A">
+<div class="wc"><b>Likes ≠ orders</b><p>Judge by cost per result, not views.</p></div></div></div><div class="cxstep" id="s2" style="--c:#FFD84A">
 <div class="shead"><div class="sbig">02</div><div><span class="stag">SET UP</span><h2>Before you start</h2><p class="sint">Ten minutes of setup so the test actually measures sales.</p></div><span class="smini" data-for="2"></span></div>
-<ol class="chk" data-sec="2"><li><label><input type="checkbox"><span class="cn">2.1</span><span class="ct">Ads Manager and Business Manager set up, with your Page and Instagram added</span></label></li><li><label><input type="checkbox"><span class="cn">2.2</span><span class="ct">Pixel / dataset on your website, or a WhatsApp / lead form ready</span></label></li><li><label><input type="checkbox"><span class="cn">2.3</span><span class="ct">A saved customer audience in Ads Manager (customer list, website visitors or Instagram engagers)</span></label></li><li><label><input type="checkbox"><span class="cn">2.4</span><span class="ct">One clear offer and a budget for a small 3-day test</span></label></li></ol></div><div class="step" id="s3" style="--c:#3878E6">
+<ol class="chk" data-sec="2"><li><label><input type="checkbox"><span class="cn">2.1</span><span class="ct">Ads Manager and Business Manager set up, with your Page and Instagram added</span></label></li><li><label><input type="checkbox"><span class="cn">2.2</span><span class="ct">Pixel / dataset on your website, or a WhatsApp / lead form ready</span></label></li><li><label><input type="checkbox"><span class="cn">2.3</span><span class="ct">A saved customer audience in Ads Manager (customer list, website visitors or Instagram engagers)</span></label></li><li><label><input type="checkbox"><span class="cn">2.4</span><span class="ct">One clear offer and a budget for a small 3-day test</span></label></li></ol></div><div class="cxstep" id="s3" style="--c:#3878E6">
 <div class="shead"><div class="sbig">03</div><div><span class="stag">THE 3 FILTERS</span><h2>Find creators in Creator Marketing Hub</h2><p class="sint">Ads Manager → All tools → <b>Creator Marketing Hub</b>. Still rolling out: if you don't see it, use Creator Marketplace / Partnership Ads Hub.</p></div><span class="smini" data-for="3"></span></div>
 <div class="funnel">
 <div class="fl f1"><i>1</i><b>CATEGORY</b><span>fits your product</span></div>
 <div class="fl f2"><i>2</i><b>LOCATION</b><span>audience where you deliver</span></div>
 <div class="fl f3"><i>3</i><b>MATCH</b><span>looks like your buyers</span></div>
-<div class="fout">= your <b>3 creators</b> shortlist ✂</div></div><ol class="chk" data-sec="3"><li><label><input type="checkbox"><span class="cn">3.1</span><span class="ct">Filter 1: <b>category</b> that fits your product (beauty, food, fitness...)</span></label></li><li><label><input type="checkbox"><span class="cn">3.2</span><span class="ct">Filter 2: <b>audience location</b>: most of their audience is where you deliver</span></label></li><li><label><input type="checkbox"><span class="cn">3.3</span><span class="ct">Filter 3: <b>match with your audience</b>: pick your saved Ads Manager audience to rank creators by similarity</span></label></li><li><label><input type="checkbox"><span class="cn">3.4</span><span class="ct">Check recent posts: real comments, content you'd put your name next to</span></label></li><li><label><input type="checkbox"><span class="cn">3.5</span><span class="ct">Shortlist 3 creators, not 1</span></label></li></ol></div><div class="step" id="s4" style="--c:#E8432E">
+<div class="fout">= your <b>3 creators</b> shortlist ✂</div></div><ol class="chk" data-sec="3"><li><label><input type="checkbox"><span class="cn">3.1</span><span class="ct">Filter 1: <b>category</b> that fits your product (beauty, food, fitness...)</span></label></li><li><label><input type="checkbox"><span class="cn">3.2</span><span class="ct">Filter 2: <b>audience location</b>: most of their audience is where you deliver</span></label></li><li><label><input type="checkbox"><span class="cn">3.3</span><span class="ct">Filter 3: <b>match with your audience</b>: pick your saved Ads Manager audience to rank creators by similarity</span></label></li><li><label><input type="checkbox"><span class="cn">3.4</span><span class="ct">Check recent posts: real comments, content you'd put your name next to</span></label></li><li><label><input type="checkbox"><span class="cn">3.5</span><span class="ct">Shortlist 3 creators, not 1</span></label></li></ol></div><div class="cxstep" id="s4" style="--c:#E8432E">
 <div class="shead"><div class="sbig">04</div><div><span class="stag">THE FORMAT</span><h2>Run it as a partnership ad</h2><p class="sint">Same creator, same content, but now it's an ad you control.</p></div><span class="smini" data-for="4"></span></div>
 <div class="pvs">
 <div class="pc bad"><small>PAID POST</small><ul><li>✗ Pay up front</li><li>✗ No targeting</li><li>✗ One shot, no testing</li></ul></div>
-<div class="pc good"><small>PARTNERSHIP AD</small><ul><li>✓ Creator's name on the ad</li><li>✓ Your budget + targeting</li><li>✓ Sales / Leads objective</li></ul></div></div><ol class="chk" data-sec="4"><li><label><input type="checkbox"><span class="cn">4.1</span><span class="ct">Ask for a partnership ad (ad code / content permission), not a one-off paid post</span></label></li><li><label><input type="checkbox"><span class="cn">4.2</span><span class="ct">Objective: <b>Sales</b> or <b>Leads</b>, not engagement</span></label></li><li><label><input type="checkbox"><span class="cn">4.3</span><span class="ct">Agree on usage rights and how long you can run the content, in writing</span></label></li></ol></div><div class="step" id="s5" style="--c:#FFD84A">
+<div class="pc good"><small>PARTNERSHIP AD</small><ul><li>✓ Creator's name on the ad</li><li>✓ Your budget + targeting</li><li>✓ Sales / Leads objective</li></ul></div></div><ol class="chk" data-sec="4"><li><label><input type="checkbox"><span class="cn">4.1</span><span class="ct">Ask for a partnership ad (ad code / content permission), not a one-off paid post</span></label></li><li><label><input type="checkbox"><span class="cn">4.2</span><span class="ct">Objective: <b>Sales</b> or <b>Leads</b>, not engagement</span></label></li><li><label><input type="checkbox"><span class="cn">4.3</span><span class="ct">Agree on usage rights and how long you can run the content, in writing</span></label></li></ol></div><div class="cxstep" id="s5" style="--c:#FFD84A">
 <div class="shead"><div class="sbig">05</div><div><span class="stag">THE TEST</span><h2>Test 3 creators for 3 days</h2><p class="sint">Small budget each. Let the numbers pick the winner, not the follower count.</p></div><span class="smini" data-for="5"></span></div>
 <div class="test">
 <div class="days"><span>DAY 1</span><span>DAY 2</span><span>DAY 3</span><span class="win">SCALE ↑</span></div>
 <div class="crs"><div class="cr"><i>A</i><small>cost / result</small><em style="--w:80%"></em></div>
 <div class="cr w"><i>B</i><small>cost / result</small><em style="--w:35%"></em><b class="wb">WINNER</b></div>
 <div class="cr"><i>C</i><small>cost / result</small><em style="--w:62%"></em></div></div>
-<p class="note">Shorter bar = cheaper result. Put the budget behind B.</p></div><ol class="chk" data-sec="5"><li><label><input type="checkbox"><span class="cn">5.1</span><span class="ct">Same offer, same budget for each creator</span></label></li><li><label><input type="checkbox"><span class="cn">5.2</span><span class="ct">Let it run a few days before you judge or edit</span></label></li><li><label><input type="checkbox"><span class="cn">5.3</span><span class="ct">Compare cost per purchase or cost per lead, not likes</span></label></li><li><label><input type="checkbox"><span class="cn">5.4</span><span class="ct">Turn off the weakest, scale the winner in small steps</span></label></li><li><label><input type="checkbox"><span class="cn">5.5</span><span class="ct">Rebook the winner for more content</span></label></li></ol></div><div class="step" id="s6" style="--c:#1A1A1A">
+<p class="cxnote">Shorter bar = cheaper result. Put the budget behind B.</p></div><ol class="chk" data-sec="5"><li><label><input type="checkbox"><span class="cn">5.1</span><span class="ct">Same offer, same budget for each creator</span></label></li><li><label><input type="checkbox"><span class="cn">5.2</span><span class="ct">Let it run a few days before you judge or edit</span></label></li><li><label><input type="checkbox"><span class="cn">5.3</span><span class="ct">Compare cost per purchase or cost per lead, not likes</span></label></li><li><label><input type="checkbox"><span class="cn">5.4</span><span class="ct">Turn off the weakest, scale the winner in small steps</span></label></li><li><label><input type="checkbox"><span class="cn">5.5</span><span class="ct">Rebook the winner for more content</span></label></li></ol></div><div class="cxstep" id="s6" style="--c:#1A1A1A">
 <div class="shead"><div class="sbig">06</div><div><span class="stag">WATCH OUT</span><h2>Red flags</h2><p class="sint">If you see these, skip the creator.</p></div><span class="smini" data-for="6"></span></div>
 <div class="flags">
 <div class="fg"><b>🚩</b><p>Most of the audience is outside your delivery area.</p></div>
 <div class="fg"><b>🚩</b><p>Huge views, but comments are all emojis or the same few words.</p></div>
-<div class="fg"><b>🚩</b><p>Won't give partnership ad access or share audience insights.</p></div></div></div><div class="done" id="done"><b>All boxes ticked ✂</b><p>You're ready to run creator ads. Want us to find the creators and run it for you?</p><a class="btn btn-red" href="/#contact">Hire us ✂</a></div></article></div>
+<div class="fg"><b>🚩</b><p>Won't give partnership ad access or share audience insights.</p></div></div></div><div class="cxdone" id="cxdone"><b>All boxes ticked ✂</b><p>You're ready to run creator ads. Want us to find the creators and run it for you?</p><a class="btn btn-red" href="/#contact">Hire us ✂</a></div></article></div>
 </section>
 <section style="padding-top:0">
   <div class="wrap"><div class="joinus"><div class="tape"></div><div><small>WANT US TO RUN IT?</small><h3>Creator ads, <span class="hl">in all ways.</span></h3><p>Finding the right creators, briefing them, and running their content as ads that sell. Tell us about your brand and we'll reply within a day.</p></div><a class="btn btn-red" href="/#contact">Hire us ✂</a></div></div>
@@ -175,16 +175,16 @@
 </section>
 <script>(function(){var bx=[].slice.call(document.querySelectorAll('.chk input')),K='olw-creator',s={};
 try{s=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
-var nv=document.querySelector('nav.homenav');if(nv)document.documentElement.style.setProperty('--navh',nv.offsetHeight+'px');var fill=document.getElementById('pfill'),pt=document.getElementById('ptxt'),done=document.getElementById('done');
-function up(){var d=0,per={};bx.forEach(function(b){var li=b.closest('li'),sec=b.closest('ol').getAttribute('data-sec');per[sec]=per[sec]||[0,0];per[sec][1]++;li.classList.toggle('on',b.checked);if(b.checked){d++;per[sec][0]++;}});
+var nv=document.querySelector('nav.homenav');if(nv)document.documentElement.style.setProperty('--navh',nv.offsetHeight+'px');var fill=document.getElementById('pfill'),pt=document.getElementById('ptxt'),done=document.getElementById('cxdone');
+function up(){var d=0,per={};bx.forEach(function(b){var li=b.closest('li'),sec=b.closest('ol').getAttribute('data-sec');per[sec]=per[sec]||[0,0];per[sec][1]++;li.classList.toggle('cxon',b.checked);if(b.checked){d++;per[sec][0]++;}});
 var pc=Math.round(100*d/bx.length);fill.style.width=pc+'%';pt.textContent=d+' / '+bx.length+' done';
 Object.keys(per).forEach(function(k){var m=document.querySelector('.smini[data-for="'+k+'"]');if(m){m.textContent=per[k][0]+' / '+per[k][1];m.classList.toggle('full',per[k][0]==per[k][1]);}
-var r=document.querySelector('.road a:nth-child('+k+')');if(r)r.classList.toggle('ok',per[k][0]==per[k][1]);});
-done.classList.toggle('show',d==bx.length);
+var r=document.querySelector('.road a:nth-child('+k+')');if(r)r.classList.toggle('cxok',per[k][0]==per[k][1]);});
+done.classList.toggle('cxshow',d==bx.length);
 try{var o={};bx.forEach(function(b,i){if(b.checked)o[i]=1});localStorage.setItem(K,JSON.stringify(o))}catch(e){}}
 bx.forEach(function(b,i){if(s[i])b.checked=true;b.addEventListener('change',up)});up();
-var els=[].slice.call(document.querySelectorAll('.step,.story'));els.forEach(function(e){e.classList.add('rv')});
-if('IntersectionObserver' in window){var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.15});els.forEach(function(e){io.observe(e)})}else els.forEach(function(e){e.classList.add('in')});})();</script>
+var els=[].slice.call(document.querySelectorAll('.cxstep,.cxstory'));els.forEach(function(e){e.classList.add('cxrv')});
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('cxin');io.unobserve(x.target)}})},{threshold:.15});els.forEach(function(e){io.observe(e)})}else els.forEach(function(e){e.classList.add('cxin')});})();</script>
 <footer class="pfoot">
   <div class="wrap">
     <div class="pf-top">
